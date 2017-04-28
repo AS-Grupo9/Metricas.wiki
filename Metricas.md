@@ -26,11 +26,11 @@ b)	Luego de la recuperación del sistema, cual es el grado de recuperación de l
 
 
 # Mantenibilidad
-## Capacidad del código para ser analizado.
+## Capacidad del código para ser analizado:
 a)	Cuál es el porcentaje de código comentado?
-## Estabilidad
+## Estabilidad:
 a)	Cuál es la cantidad de fallas por cada prueba realizada al software?
-##Capacidad del código para ser cambiado.
+##Capacidad del código para ser cambiado:
 a)	Cuál es el número de complejidad ciclomatica del código?
 
 # Usabilidad
