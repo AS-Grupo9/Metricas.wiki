@@ -61,7 +61,7 @@ Mala [>10] La cantidad de fallas por prueba es mayor a 10.
 Regular [3;10] La cantidad de fallas por prueba esta entre 3 y 10.
 Buena [0;2] La cantidad de fallas por prueba esta entre 0 y 2
 
-##Capacidad del código para ser cambiado:
+## Capacidad del código para ser cambiado:
 a)	Cuál es el número de complejidad ciclomatica del código?
 
 # Usabilidad
