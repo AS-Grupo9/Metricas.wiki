@@ -144,14 +144,13 @@ Buena [2] Cumple con 2 características.
 
 # Criterios de aceptación
 
-## Puntaje de evaluación:
+## Asignación de puntos a calificaciones:
 * Mala: 0 puntos.
 * Regular: 5 puntos.
 * Buena: 10 puntos.
 
-**Total: 130 puntos (13 características con 10 puntos cada una)**
+**Total: 130 puntos (13 características de hasta 10 puntos cada una)**
 
 ## Criterio de aceptación:
-* Mayor a 90 puntos sobre 130 posibles (> 90/130)
-* Equivalente a cumplir con el 70% de los requerimientos.
-* Y además, no tener 4 o más características con puntaje 0.
+* Mayor a 7 puntos promedio (Puntos obtenidos/13 > 7), equivalente a cumplir con el 70% de los requerimientos.
+* Y además, no tener 4 o más características con califiación "Mala" (0 puntos).
