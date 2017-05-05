@@ -25,6 +25,8 @@
 * Adaptabilidad
 * Instabilidad
 
+[**Criterios de Aceptación**](https://github.com/AS-Grupo9/Metricas/wiki/Metricas/_edit#criterios-de-aceptaci%C3%B3n)
+
 # Funcionabilidad
 ## Seguridad de acceso:
 a)	¿El sistema posee un login con autentificación de usuario y contraseña?
