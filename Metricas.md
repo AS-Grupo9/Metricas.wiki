@@ -1,27 +1,27 @@
 # Índice de características y subcaracterísticas utilizadas:
 
-**1. Funcionabilidad**
+[**1. Funcionabilidad**](https://github.com/AS-Grupo9/Metricas/wiki/Metricas#funcionabilidad)
 * Seguridad de acceso
 * Exactitud de resultados
 
-**2. Eficiencia**
+[**2. Eficiencia**](https://github.com/AS-Grupo9/Metricas/wiki/Metricas#eficiencia)
 * Utilización de recursos
 * Comportamiento en el tiempo
 
-**3. Fiabilidad**
+[**3. Fiabilidad**](https://github.com/AS-Grupo9/Metricas/wiki/Metricas#fiabilidad)
 * Tolerancia a fallos
 * Capacidad de recuperación de errores
 
-**4. Mantenibilidad**
+[**4. Mantenibilidad**](https://github.com/AS-Grupo9/Metricas/wiki/Metricas#mantenibilidad)
 * Capacidad del código para ser analizado
 * Estabilidad
 * Capacidad del código para ser cambiado
 
-**5. Usabilidad**
+[**5. Usabilidad**](https://github.com/AS-Grupo9/Metricas/wiki/Metricas#usabilidad)
 * Capacidad para ser entendido
 * Capacidad para ser operado
 
-**6. Portabilidad**
+[**6. Portabilidad**](https://github.com/AS-Grupo9/Metricas/wiki/Metricas#portabilidad)
 * Adaptabilidad
 * Instabilidad
 
