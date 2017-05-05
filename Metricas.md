@@ -25,7 +25,7 @@
 * Adaptabilidad
 * Instabilidad
 
-[**Criterios de Aceptación**](https://github.com/AS-Grupo9/Metricas/wiki/Metricas/#criterios-de-aceptaci%C3%B3n)
+[**Criterios de Aceptación**](https://github.com/AS-Grupo9/Metricas/wiki/Metricas#criterios-de-aceptaci%C3%B3n)
 
 # Funcionabilidad
 ## Seguridad de acceso:
